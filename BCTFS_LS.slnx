@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="HomeWork/HomeWork.csproj" Id="fdb32121-c4dd-43a1-aebe-fbb3455ad47c" />
   <Project Path="Task1/Task1.csproj" />
   <Project Path="Task2/Task2.csproj" />
   <Project Path="Task3/Task3.csproj" />
