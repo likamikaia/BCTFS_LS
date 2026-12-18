@@ -21,116 +21,85 @@
             //    Console.WriteLine("Invalid input!");
             //}
 
-            #endregion
+            #endregion task1
 
 
             #region Task 2
             // წაკითხულ რიცხვამდე დააჯამებს ყველა ლუწ რიცხვს და ჯამს გამოიტანს კონსოლში
 
-            //problema: 1.უარყოფითი რიცხვებისთვის ციკლის გაწერა; 2. როცა შემყავს "111111" ლუწ რიცხვთა ჯამს აბრუნებს უარყოფითს (რაც მათემატიკურად შეუძლებელია;
+            //problema: 1.უარყოფითი რიცხვებისთვის ციკლის გაწერა; 2.როცა შემყავს "111111" ლუწ რიცხვთა ჯამს აბრუნებს უარყოფითს(რაც მათემატიკურად შეუძლებელია;
+            //    საბოლოო სწორი ვარიანტი:
 
-            // საბოლოო სწორი ვარიანტი:
-            //Console.Write("Enter a number: ");
-            //long sum = 0;
+            Console.Write("Enter a number: ");
+            long sum = 0;
 
-            //if (long.TryParse(Console.ReadLine(), out long number))
-            //{
-            //    long start = number >= 0 ? 2 : -2;
-            //    long step = number >= 0 ? 2 : -2;
+            if (long.TryParse(Console.ReadLine(), out long number))
+            {
+                long start = number >= 0 ? 2 : -2;
+                long step = number >= 0 ? 2 : -2;
 
-            //    for (long i = start; number >= 0 ? i <= number : i >= number; i += step)
-            //    {
-            //        sum += i;
-            //    }
+                for (long i = start; number >= 0 ? i <= number : i >= number; i += step)
+                {
+                    sum += i;
+                }
 
-            //    Console.WriteLine($"Sum of even numbers: {sum}");
-            //}
-            //else
-            //{
-            //    Console.WriteLine("Invalid input!");
-            //}
+                Console.WriteLine($"Sum of even numbers: {sum}");
+            }
+            else
+            {
+                Console.WriteLine("Invalid input!");
+            }
 
-            //Console.Write("Enter a number");
-            //int sum = 0;
-            //if (int.TryParse(Console.ReadLine(), out int number))
-            //{
-            //    for (int i = 0; i <= number; i++)
-            //    {
-            //        if (i % 2 == 0)
-            //        {
-            //            Console.WriteLine(i);
-            //            sum += i;
-            //        }
-            //    }
-            //    Console.WriteLine($"Sum of even numbers: {sum}");
-            //}
-            //else
-            //{
-            //    Console.WriteLine("Invalid input!");
-            //}
-
-            //Console.Write("Enter a number: ");
-            //int sum = 0;
-
-            //if (int.TryParse(Console.ReadLine(), out int number))
-            //{
-            //    for (int i = 2; i <= number; i += 2) //ufro swrafad datvlis radgan 0idan unda daiwtos isedac atvla yoveli momdevno 2 ki luwia;
-            //    {
-            //        sum += i;
-            //    }
-
-            //    Console.WriteLine($"Sum of even numbers: {sum}");
-            //}
-            //else
-            //{
-            //    Console.WriteLine("Invalid input!");
-            //}
-
-            #endregion
+            #endregion task2
 
             #region Task 3
             //binary search
-            //Random random = new Random();
-            //int randomNumber = random.Next(1, 101);
+            /*int randomNumber = Random.Shared.Next(1, 100);
 
-            //int min = 1;
-            //int max = 100;
+            int min = 1;
+            int max = 100;
 
-            //while (min <= max)
-            //{
-            //    int middle = min + (max - min) / 2;
+            while (min <= max)
+            {
+                int middle = min + (max - min) / 2;
 
-            //    Console.WriteLine($"Try a number between {min} and {max}");
-            //    Console.WriteLine($"Binary search suggestion: {middle}");
+                Console.WriteLine($"Try a number between {min} and {max}");
+                Console.WriteLine($"Binary search suggestion: {middle}");
 
-            //    Console.Write("Enter your guess: ");
+                Console.Write("Enter your guess: ");
 
-            //    if (!int.TryParse(Console.ReadLine(), out int guess))
-            //    {
-            //        Console.WriteLine("Invalid input!");
-            //        continue;
-            //    }
+                if (!int.TryParse(Console.ReadLine(), out int guess))
+                {
+                    Console.WriteLine("Invalid input!");
+                    continue;
+                }
 
-            //    if (guess == randomNumber)
-            //    {
-            //        Console.WriteLine("Congratulations! You guessed it!");
-            //        break;
-            //    }
-            //    else if (guess < randomNumber)
-            //    {
-            //        Console.WriteLine("The number is higher!");
-            //        min = guess + 1;
-            //    }
-            //    else
-            //    {
-            //        Console.WriteLine("The number is lower!");
-            //        max = guess - 1;
-            //    }
-            //}
+                if (guess < min || guess > max)
+                {
+                    Console.WriteLine("Enter a number within the current range!");
+                    continue;
+                }
 
-            // zustad davalebis pirobit tu gavitvaliswinebt amocanas
+                if (guess == randomNumber)
+                {
+                    Console.WriteLine("Congratulations! You guessed it!");
+                    break;
+                }
+                else if (guess < randomNumber)
+                {
+                    Console.WriteLine("The number is higher!");
+                    min = guess + 1;
+                }
+                else
+                {
+                    Console.WriteLine("The number is lower!");
+                    max = guess - 1;
+                }
+            }
 
-            int randomNumber = Random.Shared.Next(1, 101);
+             //--zustad davalebis pirobit tu gavitvaliswinebt amocanas
+
+            int randomNumber = Random.Shared.Next(1, 100);
 
             int guess = 0;
 
@@ -153,8 +122,8 @@
                     Console.WriteLine("Wrong guess! Try again.");
                 }
             }
-
-            #endregion
+            */
+            #endregion  task3
         }
-    }
+    } 
 }
