@@ -21,7 +21,7 @@
             //    Console.WriteLine("Invalid input!");
             //}
 
-            #endregion task1
+            #endregion //task1
 
 
             #region Task 2
@@ -50,7 +50,7 @@
                 Console.WriteLine("Invalid input!");
             }
 
-            #endregion task2
+            #endregion // task2
 
             #region Task 3
             //binary search
@@ -123,7 +123,7 @@
                 }
             }
             */
-            #endregion  task3
+            #endregion  //task3
         }
     } 
 }
